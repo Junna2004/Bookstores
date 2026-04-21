@@ -1,0 +1,86 @@
+body{
+    font-family:"Roboto";
+}
+.book-card{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    border-radius: 10px;
+    border-color:gray;
+    border-width:1px;
+    border-style:solid;
+    height:350px;
+    padding:15px;
+    margin:15px;
+    gap:80px;
+  
+
+}
+.book-img{
+    height:80%;
+    width:15%;
+    
+   
+}
+
+
+.icons-cont{
+    margin-left:20px;
+    display:flex;
+    display: inline-flex;
+    gap:10px;
+    
+    
+}
+.icons-bg{
+    border: 1px gray solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+     padding:10px;
+     background-color: orange;
+}
+.icon{
+    height: 23px;
+    width:23px;
+}
+.icon:hover{
+    color:orange;
+    cursor:pointer;
+    
+}
+.add-to-cart-btn{
+    background-color:red;
+    height:40px;
+    width:160px;
+    color: aliceblue;
+    border-width:0px;
+    border-radius:20px;
+    padding:10px;
+    
+
+}
+.btn-icon-cont{
+    display:flex;
+   
+    align-items:center;
+}
+.card-text h3{
+    color: aqua;
+    font-weight:bold;
+}
+.card-text h1{
+    color: darkslateblue;
+}
+.card-text p{
+    color:gray;
+}
+.list{
+    list-style-type:none;
+   
+}
+.link{
+    text-decoration:none;
+}
